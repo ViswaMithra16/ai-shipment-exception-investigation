@@ -1,29 +1,64 @@
-# AI-Powered Shipment Exception Detection and Investigation Platform
+# Problem Statement: AI-Powered Shipment Exception Detection and Investigation Platform
 
-## 1. Problem
+## 1. Background
 
-Describe the problem faced by logistics and supply chain operations when shipment information is fragmented, incomplete or inconsistent.
+Modern logistics operations depend on shipment tracking events, carrier updates, transportation milestones, estimated arrival times, delivery commitments and operational data to monitor the movement of goods.
 
-## 2. Who experiences this problem?
+Although these data sources provide shipment visibility, identifying shipments at risk and investigating the reasons behind disruptions often requires manual analysis across multiple information sources.
 
-Describe the people who experience this problem, such as logistics analysts, transportation operations teams or distribution center operations teams.
+Shipment exceptions such as delayed milestones, extended transit gaps and changes in estimated arrival times can impact downstream operations, delivery commitments and supply chain reliability.
 
-## 3. Why is this problem important?
+## 2. Problem
 
-Explain why shipment exceptions matter. Consider operational delays, manual investigation effort, incomplete information and uncertainty.
+Shipment exception identification and investigation can be challenging due to fragmented tracking information, delayed event updates, inconsistent carrier data and the effort required to understand the context of a shipment disruption.
 
-## 4. Current challenges
+Operational teams may need to manually review shipment history, compare expected and actual milestones, assess delivery commitments and determine appropriate follow-up actions.
 
-List at least 4 challenges logistics analysts face when investigating shipment exceptions.
+The challenge is not only identifying delayed shipments but also distinguishing actionable exceptions from normal operational variation, assessing their potential impact and providing sufficient evidence to support investigation and decision-making.
 
-## 5. Proposed solution
+## 3. Proposed Solution
 
-Describe how an AI-powered system could help detect, investigate and explain shipment exceptions.
+This project proposes an AI-powered shipment exception detection and investigation platform that analyzes shipment events, milestone deviations, estimated arrival times, transit patterns and operational context to identify shipments at risk.
 
-## 6. Expected outcome
+The platform will:
 
-Describe what you want the platform to demonstrate by the end of this independent project.
+- Detect potential shipment exceptions using rule-based and data-driven approaches.
+- Classify exceptions based on their type and severity.
+- Prioritize shipments based on delivery commitments and operational impact.
+- Analyze shipment history and supporting information to identify potential root causes.
+- Generate evidence-based investigation summaries.
+- Recommend potential recovery or follow-up actions.
+- Provide human review and decision-making capabilities.
 
-## 7. Project independence
+## 4. Project Objective
 
-Confirm that this project will use publicly available or synthetic data, independently developed code and publicly documented technical resources. No confidential or proprietary company information will be used.
+The objective is to develop a prototype that demonstrates how data-driven exception detection and AI-assisted investigation can improve shipment visibility, reduce manual investigation effort and support more proactive logistics decision-making.
+
+## 5. Initial Exception Types
+
+The initial prototype will focus on:
+
+- Delayed shipment / ETA deviation.
+- Missed shipment milestone.
+- Shipment with unusually long tracking inactivity.
+
+Additional exception types may be introduced in future iterations.
+
+## 6. Expected Outcomes
+
+- Early identification of potential shipment disruptions.
+- Improved exception prioritization.
+- Evidence-based investigation summaries.
+- Explainable exception classification.
+- AI-assisted operational recommendations.
+- Measurable prototype performance using defined evaluation metrics.
+
+## 7. Project Boundaries
+
+This project will use synthetic or publicly available data where permitted.
+
+The prototype will not access confidential company systems, internal shipment records, proprietary operational data or restricted APIs.
+
+AI-generated findings will be presented as potential explanations and recommendations rather than confirmed operational facts.
+
+Human review will remain part of the recommendation and decision workflow.
